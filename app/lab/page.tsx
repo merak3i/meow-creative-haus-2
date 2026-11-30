@@ -33,6 +33,34 @@ export default function Lab() {
           Explore meow.wild ↗
         </a>
       </nav>
+      <section
+        id="opc-issue-02"
+        className="mb-16 grid items-start gap-8 md:grid-cols-[minmax(0,380px)_1fr] md:gap-12"
+      >
+        <video
+          className="block h-auto w-full border border-surface-border bg-[#0a0a0a]"
+          src="/work-media/opc-issue-02-haus-os-173s-720p30-v06.mp4"
+          poster="/work-media/opc-issue-02-haus-os-poster.webp"
+          controls
+          playsInline
+          preload="none"
+          width={720}
+          height={1280}
+        />
+        <div>
+          <p className="eyebrow">Studio release · 30 Nov 2026</p>
+          <h2>OPC Issue 02, the Haus OS cut</h2>
+          <p>
+            Two minutes and fifty-three seconds inside the studio&apos;s own
+            desktop: five client windows, six bots on one server, fourteen
+            meme beats, and a founder who barely sleeps. Rendered entirely in
+            code, no editing app, real client frames only.
+          </p>
+          <Link className="source-link" href="/studio-notes/opc-issue-02-build">
+            How it got built, the long version ↗
+          </Link>
+        </div>
+      </section>
       <div className="work-grid lab-work-grid">
         {[
           "meow-ops",

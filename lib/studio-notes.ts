@@ -12,6 +12,17 @@ export interface StudioNoteIssue {
 // Add each published issue here; its existing permanent URL remains unchanged.
 export const studioNoteIssues: StudioNoteIssue[] = [
   {
+    issue: "02",
+    title: "Inside the machine: how OPC Issue 02 got built",
+    description:
+      "A 173-second studio release rendered in code: five client windows, six bots, a 5,000-template meme index, six versions and the rules they left behind.",
+    publishedAt: "2026-11-30",
+    href: "/studio-notes/opc-issue-02-build",
+    cover: "/studio-notes/opc-02/cover.webp",
+    coverWidth: 1672,
+    coverHeight: 941,
+  },
+  {
     issue: "01",
     title: "been building, forgot to write about it",
     description:

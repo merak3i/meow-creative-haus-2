@@ -20,6 +20,7 @@ Canonical: ${siteConfig.url}/
 - [Tales of Meow](${siteConfig.url}/tales-of-meow): philosophical dialogue reels, watchable on the page
 - [50 Shades of Meow](${siteConfig.url}/50-shades-of-meow): monthly series, a carousel and a data-sculpture reel with an original score
 - [Studio notes](${siteConfig.url}/studio-notes-september-2026): September 2026
+- [Studio notes Issue 02](${siteConfig.url}/studio-notes/opc-issue-02-build): how OPC Issue 02 got built, the Haus OS studio release
 - [Studio Notes archive](${siteConfig.url}/studio-notes): permanent links to each issue
 - [Updates](${siteConfig.url}/updates): complete dated release records
 - [Skills](${siteConfig.url}/lab/skills): editable public skills

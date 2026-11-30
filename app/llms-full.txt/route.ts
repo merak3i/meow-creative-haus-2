@@ -27,6 +27,8 @@ Issue 01: ${siteConfig.url}/tech-misc-larp/issue-01
 Tales of Meow: ${siteConfig.url}/tales-of-meow
 50 Shades of Meow: ${siteConfig.url}/50-shades-of-meow
 September studio notes: ${siteConfig.url}/studio-notes-september-2026
+Studio Notes Issue 02, how OPC Issue 02 got built: ${siteConfig.url}/studio-notes/opc-issue-02-build
+OPC Issue 02 release film (Lab): ${siteConfig.url}/lab#opc-issue-02
 Studio Notes issue archive: ${siteConfig.url}/studio-notes
 Public skills: ${siteConfig.url}/lab/skills
 
