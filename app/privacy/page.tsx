@@ -62,6 +62,18 @@ export default function PrivacyPage() {
           </section>
 
           <section>
+            <h2 className="text-display-md text-text">Internal studio tools</h2>
+            <p className="mt-4">
+              The studio runs a small internal tool, MCH-VPS-backup, on its own
+              server. It signs in with the studio&apos;s Google account and
+              stores encrypted backups and finished project files in that
+              account&apos;s Google Drive. It can open only the Drive files it
+              creates itself. It is not offered to the public, and it does not
+              collect, share or sell anyone else&apos;s Google data.
+            </p>
+          </section>
+
+          <section>
             <h2 className="text-display-md text-text">Contact</h2>
             <p className="mt-4">
               To ask about your information or request a correction or deletion,
@@ -78,7 +90,7 @@ export default function PrivacyPage() {
         </div>
 
         <p className="mt-16 text-sm text-text-dim">
-          Last updated: 28 July 2026
+          Last updated: 2 December 2026
         </p>
       </div>
     </section>
