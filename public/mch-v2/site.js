@@ -27,7 +27,18 @@ musicButton.addEventListener('click',async()=>{
 addEventListener('pagehide',saveMusic);
 music.addEventListener('timeupdate',saveMusic);
 musicState();
-if(!musicOff)music.play().catch(()=>musicState());
+/* start on load; browsers block sound before a gesture, so retry on the first tap, key or click */
+const GESTURES=['pointerdown','pointerup','touchend','keydown','click'];
+function startOnGesture(ev){
+  if(musicOff||!music.paused||(ev&&ev.target&&ev.target.closest&&ev.target.closest('.music-toggle')))return;
+  music.play().catch(()=>musicState());
+}
+function disarmGesture(){GESTURES.forEach(g=>removeEventListener(g,startOnGesture,true));}
+music.addEventListener('play',disarmGesture);
+if(!musicOff){
+  GESTURES.forEach(g=>addEventListener(g,startOnGesture,true));
+  music.play().catch(()=>musicState());
+}
 
 /* theme tokens for canvases */
 const listeners=[];MCH.onTheme=f=>listeners.push(f);
