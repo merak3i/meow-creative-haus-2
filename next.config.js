@@ -51,6 +51,7 @@ const nextConfig = {
         { source: "/privacy", destination: "/mch-v2/privacy.html" },
         { source: "/services", destination: "/mch-v2/services.html" },
         { source: "/studio-notes", destination: "/mch-v2/studio-notes.html" },
+        { source: "/studio-notes/opc-issue-02-build", destination: "/mch-v2/studio-notes/opc-issue-02-build.html" },
         { source: "/tech-misc-larp", destination: "/mch-v2/tech-misc-larp.html" },
         { source: "/tales-of-meow", destination: "/mch-v2/tales-of-meow.html" },
         { source: "/50-shades-of-meow", destination: "/mch-v2/50-shades-of-meow.html" },
