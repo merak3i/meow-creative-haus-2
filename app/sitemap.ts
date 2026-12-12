@@ -33,6 +33,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
         date: "2026-07-29",
       },
       { route: "/privacy", date: "2026-07-28" },
+      { route: "/merak3i-sauce", date: "2026-11-30" },
+      { route: "/work/hegde-bros", date: "2026-10-07" },
+      { route: "/work/lychy-jelly", date: "2026-11-12" },
     ].map((p) => ({ url: siteConfig.url + p.route, lastModified: p.date })),
     ...workProjects.map((p) => ({
       url: `${siteConfig.url}/work/${p.slug}`,

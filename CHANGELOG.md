@@ -3,6 +3,10 @@
 ## 2026-12-13
 
 - Work index: Ministry of Drinks (new logo) and Sirens Lounge and Bar added as logo tiles under the project grid. Logos only, self-hosted in `/mch-v2/assets/clients/`.
+- Tender Moments: new "What travelled" frame, a bar chart of the four most-viewed Instagram pieces from October to December 2026 (Sports Day reel 25,320; First 25: Time's running out 18.3K; Who's holding it? 7.3K; Preschool + LKG offer 6.3K). Views as read from Instagram insights, boosts included. No footage of children is hosted on this site.
+- Tender Moments: new "Tender Moments becomes BLUM" frame. Before and after logos with Hoovi flying between them, the eight-colour palette, a four-step timeline and two redrawn series posts (Kids 101 #001, Parenting 101 #001). Linked items 18 to 20.
+- QA: Work index counts corrected (28 projects in the hero, 24 cards, Websites 10, Motion 11). Margin notes work again on Work, Dil Se Rave and Manipal Aerosports; 20 new lines (838 in total), renumbered on all 39 pages.
+- QA: the Tender Moments roster logo no longer points at a hashed build path; it is served from `/mch-v2/assets/clients/`. Sitemap gains `/merak3i-sauce`, `/work/hegde-bros` and `/work/lychy-jelly`.
 - Work index: the Avenue Tree and Labdhi Resorts frame is retired. Both logos stay as two small muted tiles under the roster, with no heading, description or site buttons.
 
 ## 2026-10-23
