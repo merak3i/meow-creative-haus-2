@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13
+
+- Work index: Ministry of Drinks (new logo) and Sirens Lounge and Bar added as logo tiles under the project grid. Logos only, self-hosted in `/mch-v2/assets/clients/`.
+- Work index: the Avenue Tree and Labdhi Resorts frame is retired. Both logos stay as two small muted tiles under the roster, with no heading, description or site buttons.
+
 ## 2026-10-23
 
 - Homepage: Ink is now the way into meow.wild. Hover (or focus) shows his invitation, a click opens meow-wild.vercel.app in a new tab. His spoken line on tap is retired.
