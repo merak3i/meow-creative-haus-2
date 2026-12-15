@@ -12,6 +12,8 @@ Canonical: ${siteConfig.url}/
 - [Services](${siteConfig.url}/services): scope and capabilities
 - [Before we start](${siteConfig.url}/#before-we-start): project questions and direct answers
 - [Lab](${siteConfig.url}/lab): tools, motion studies and original art
+- [Sirens Lounge & Bar](${siteConfig.url}/work/sirens): San Diego bar brand, pin-up crew characters, website (sirensloungenbar.com) and opening-week launch
+- [BLUM rebrand](${siteConfig.url}/work/blum): Tender Moments Hebbal renamed BLUM International Preschool & Montessori; Hoovi mascot, print, walls, website (blum-edu.com)
 - [Patherle build](${siteConfig.url}/work/patherle): selected interfaces, beta status
 - [1ClickWebsite India build](${siteConfig.url}/work/1clickwebsite-india): alpha workflow exploration
 - [meow.wild build](${siteConfig.url}/work/meow-wild): interactive cat scroll story
