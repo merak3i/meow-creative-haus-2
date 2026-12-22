@@ -251,9 +251,9 @@ document.addEventListener('pause',settle,true);document.addEventListener('ended'
 const reelLinks=$$('a[data-reel]');
 if(reelLinks.length&&typeof HTMLDialogElement==='function'){
   const box=document.createElement('dialog');box.className='reelbox';box.setAttribute('aria-label','Reel player');
-  box.innerHTML='<div class="rb-in"><div class="rb-card"><video controls playsinline preload="none"></video><div class="rb-meta"><b></b><span class="rb-s"></span><a class="rb-ig" target="_blank" rel="noopener">Also on Instagram ↗</a></div></div><button class="rb-x" type="button" aria-label="Close the reel">×</button></div>';
+  box.innerHTML='<div class="rb-in"><div class="rb-card"><video controls playsinline preload="none"></video><div class="rb-meta"><b></b><span class="rb-s"></span><a class="rb-ig" target="_blank" rel="noopener">Also on Instagram ↗</a><a class="rb-yt" target="_blank" rel="noopener" hidden>Full track on YouTube ↗</a></div></div><button class="rb-x" type="button" aria-label="Close the reel">×</button></div>';
   document.body.appendChild(box);
-  const bv=box.querySelector('video'),bt=box.querySelector('.rb-meta b'),bs=box.querySelector('.rb-s'),bi=box.querySelector('.rb-ig');
+  const bv=box.querySelector('video'),bt=box.querySelector('.rb-meta b'),bs=box.querySelector('.rb-s'),bi=box.querySelector('.rb-ig'),by=box.querySelector('.rb-yt');
   const close=()=>{bv.pause();box.close();};
   box.querySelector('.rb-x').addEventListener('click',close);
   box.addEventListener('click',e=>{if(e.target===box||e.target.classList.contains('rb-in'))close();});
@@ -261,9 +261,16 @@ if(reelLinks.length&&typeof HTMLDialogElement==='function'){
   reelLinks.forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();
     bv.poster=a.dataset.poster||'';bv.src=a.getAttribute('href');bt.textContent=a.dataset.title||'';bs.textContent=a.dataset.meta||'';
     if(a.dataset.ig){bi.href=a.dataset.ig;bi.hidden=false;}else bi.hidden=true;
+    if(a.dataset.yt){by.href=a.dataset.yt;by.textContent=/\/channel\//.test(a.dataset.yt)?'More on YouTube ↗':'Full track on YouTube ↗';by.hidden=false;}else by.hidden=true;
     box.classList.toggle('wide','wide' in a.dataset);bv.muted='silent' in a.dataset;
     box.showModal();bv.play().catch(()=>{});}));
 }
+
+/* silent stage loops: play only while on screen, hold still under reduced motion */
+const loops=$$('video[data-loop]');
+if(loops.length&&!reduce&&'IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(en=>{const v=en.target;if(en.isIntersecting){v.muted=true;v.play().catch(()=>{});}else v.pause();}),{threshold:.2});
+  loops.forEach(v=>io.observe(v));}
 
 /* photo dumps: swipe, drag, arrow keys and a frame counter */
 $$('.dump').forEach(d=>{const tr=d.querySelector('.dump-track'),sl=[...d.querySelectorAll('.dump-slide')];if(!tr||!sl.length)return;

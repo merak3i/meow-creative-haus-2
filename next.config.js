@@ -68,6 +68,7 @@ const nextConfig = {
         { source: "/work/coastal-karnataka-sailing-club", destination: "/mch-v2/work/coastal-karnataka-sailing-club.html" },
         { source: "/work/dil-se-rave", destination: "/mch-v2/work/dil-se-rave.html" },
         { source: "/work/lychy-jelly", destination: "/mch-v2/work/lychy-jelly.html" },
+        { source: "/work/filmy-af", destination: "/mch-v2/work/filmy-af.html" },
         { source: "/work/eaash", destination: "/mch-v2/work/eaash.html" },
         { source: "/work/falcon-fitness", destination: "/mch-v2/work/falcon-fitness.html" },
         { source: "/work/hegde-bros", destination: "/mch-v2/work/hegde-bros.html" },

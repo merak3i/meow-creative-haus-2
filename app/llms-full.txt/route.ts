@@ -17,6 +17,10 @@ AI automation and marketing: ${siteConfig.url}/ai-automation-digital-marketing-m
 
 ## Work and status
 ${workProjects.map((p) => `- ${p.name}: ${p.description} Status: ${p.status}. ${siteConfig.url}/work/${p.slug}`).join("\n")}
+- Filmy AF: Stage visuals for a monthly Bollywood party in the San Francisco Bay Area, run by Rushil and Diksha of Lychy Jelly (instagram.com/filmy__af). Ten screen loops, sixteen logo treatments, eight posters, five walk-in films. Status: Delivered December 2026. ${siteConfig.url}/work/filmy-af
+- Lychy Jelly: San Francisco desi EDM duo of Rushil and Diksha (instagram.com/lychyjelly). VJ loops, mascots in motion, six concept films and one visual identity shared with Filmy AF and Dil Se Rave. Status: Ongoing. ${siteConfig.url}/work/lychy-jelly
+- BLUM: Rebrand of Tender Moments Hebbal. Status: Live. ${siteConfig.url}/work/blum
+- Sirens Lounge & Bar: San Diego bar brand, website and launch. Status: Live. ${siteConfig.url}/work/sirens
 
 ## Project questions
 ${faqs.map((f) => `### ${f.question}\n${f.answer}\n${siteConfig.url}${f.href}\n`).join("\n")}

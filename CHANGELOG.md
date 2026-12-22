@@ -1,8 +1,18 @@
 # Changelog
 
+## 2026-12-23
+
+- New case page `/work/filmy-af`: the best half minute of each of the ten Filmy AF loops (720p H.264, 27 to 31 s, 5 to 9 MB each), cut on the bars to the duo's own edits, a silent montage at the top, soundtrack credits linked to YouTube, a short FAQ and JSON-LD (CreativeWork, VideoObject, BreadcrumbList, FAQPage). Own share image, sitemap, `llms.txt` and `llms-full.txt` entries.
+- `/work/lychy-jelly` rebuilt: seven new loop cuts with music (the animals, the mascots, a new mirror ball in place of "Disco lights", kaleidoscope, tunnels, characters, logos) beside five of the earlier excerpts, plus "Two people, three doors", the story of how Lychy Jelly, Filmy AF and Dil Se Rave fit together. "Disco lights", "Disco dancer" and "Chrome tunnel" left the page.
+- `/work/dil-se-rave` reframed around the community: four new loop cuts with music from the anniversary show files, the story of the night, a timeline and a FAQ. The concept films and backdrop studies stay.
+- `/studio-notes/opc-issue-02-build`: the article told twice as ten-slide swipe carousels, an eight-bit game starring Tinker and a detective case file about Version 5.
+- `site.js`: the reel player can link to the full track (`data-yt`); silent loops (`video[data-loop]`) play only while on screen and hold still under reduced motion. `site.css`: arched doors, two-column and lead galleries, tally row.
+- Homepage: Filmy AF takes the Tender Moments slot in Work, since BLUM next to it is the same school. Lab and Work cards for Lychy Jelly and Dil Se Rave have new covers and copy.
+- Work index: 27 cards, filter counts corrected, logo tiles under the grid removed with one unused client logo.
+- Margin notes work again on the homepage and the Work index (box counts had drifted), 25 new or rewritten lines, 857 in total, renumbered on all 39 pages.
+
 ## 2026-12-13
 
-- Work index: Ministry of Drinks (new logo) and Sirens Lounge and Bar added as logo tiles under the project grid. Logos only, self-hosted in `/mch-v2/assets/clients/`.
 - Tender Moments: new "What travelled" frame, a bar chart of the four most-viewed Instagram pieces from October to December 2026 (Sports Day reel 25,320; First 25: Time's running out 18.3K; Who's holding it? 7.3K; Preschool + LKG offer 6.3K). Views as read from Instagram insights, boosts included. No footage of children is hosted on this site.
 - Tender Moments: new "Tender Moments becomes BLUM" frame. Before and after logos with Hoovi flying between them, the eight-colour palette, a four-step timeline and two redrawn series posts (Kids 101 #001, Parenting 101 #001). Linked items 18 to 20.
 - QA: Work index counts corrected (28 projects in the hero, 24 cards, Websites 10, Motion 11). Margin notes work again on Work, Dil Se Rave and Manipal Aerosports; 20 new lines (838 in total), renumbered on all 39 pages.

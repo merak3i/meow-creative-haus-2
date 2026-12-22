@@ -201,7 +201,7 @@ export default function Home() {
         <div className="lab-links">
           <Link href="/work/dil-se-rave">
             <span className="eyebrow">Motion studies</span>
-            <h3>DSR / Dil Se Rave ↗</h3>
+            <h3>Dil Se Rave ↗</h3>
             <p>
               Silent backdrop loops: chrome, contour fields and layered motion.
             </p>

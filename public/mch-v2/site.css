@@ -548,3 +548,37 @@ html.theming,html.theming *,html.theming *::before,html.theming *::after{transit
 #blum .gallery .item .media{aspect-ratio:4/5}
 @media (max-width:760px){.reach li{grid-template-columns:28px minmax(0,1fr)}.reach .rv{grid-column:2;text-align:left}.rebrand{grid-template-columns:1fr 1fr}.rb-fly{grid-column:1/-1;grid-row:2;height:96px}.rb-sw{grid-template-columns:repeat(4,minmax(0,1fr))}.rb-steps{grid-template-columns:1fr;border-top:0;gap:0}.rb-steps li{border-top:1px solid var(--line);padding:16px 0 18px}.rb-sw b{font-size:10.5px;overflow:hidden;text-overflow:ellipsis}}
 @media (prefers-reduced-motion:reduce){.reach .rt i,.rb-fly img{animation:none}}
+
+/* stage work: loops, doors, credits (Lychy Jelly, Filmy AF, Dil Se Rave) */
+.stagevid{border-radius:6px;overflow:hidden;border:1px solid var(--line);background:#0f0e14}
+.stagevid video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.gallery.duo{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,3.4vw,48px) clamp(16px,2vw,28px)}
+.gallery.lead{gap:clamp(28px,3vw,40px) clamp(16px,2vw,24px)}
+.gallery.lead .item.big{grid-column:span 2;grid-row:span 2}
+.gallery.wide.lead .item.big .media{flex:1;aspect-ratio:auto;min-height:0}
+.gallery.lead .item.big h3{font-size:clamp(24px,2.4vw,34px)}
+.gallery.wide .item .media img{width:100%;height:100%;object-fit:cover}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,36px);margin:clamp(8px,2vw,24px) 0 clamp(8px,2vw,24px)}
+.door{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:var(--ink);min-width:0}
+.door .arch{display:block;position:relative;overflow:hidden;aspect-ratio:11/12;margin-bottom:8px;border-radius:50% 50% 8px 8px / 46% 46% 8px 8px;border:1px solid var(--line);background:#0f0e14}
+.door .arch::after{content:"";position:absolute;inset:7px;border-radius:inherit;border:1px solid rgba(241,240,244,.35);pointer-events:none}
+.door video{display:block;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.door:hover video{transform:scale(1.04)}
+.door .k{color:var(--violet)}
+.door h3{font-size:clamp(20px,2vw,28px);font-variation-settings:"wdth" 88;font-weight:550}
+.door p{color:var(--ink2)}
+a.door:hover h3{color:var(--violet)}
+.door.here .arch{border-color:var(--violet)}
+.slab .side a:not(.btn):not(.link),.faq .a a:not(.link){color:var(--violet);text-underline-offset:3px}
+.doors + .rb-line{max-width:28ch}
+.tally{list-style:none;margin:clamp(28px,4vw,52px) 0 0;padding:clamp(20px,2.4vw,32px) 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.tally li{display:grid;gap:4px}
+.tally b{font-family:var(--display);font-size:clamp(40px,5vw,76px);line-height:1;font-weight:600;font-variation-settings:"wdth" 80;letter-spacing:-.03em}
+.tally .mono{color:var(--ink2)}
+.reelbox .rb-meta a[hidden]{display:none}
+@media (max-width:1100px){.gallery.lead .item.big{grid-row:auto}.gallery.wide.lead .item.big .media{aspect-ratio:16/9;flex:none}}
+@media (max-width:760px){.gallery.duo{grid-template-columns:1fr}.gallery.lead .item.big{grid-column:auto}.doors{grid-template-columns:1fr;gap:34px}.tally{grid-template-columns:1fr 1fr}}
+@media (prefers-reduced-motion:reduce){.door video{transition:none}.door:hover video{transform:none}}
+.showcase-top.big .head h1{font-size:clamp(60px,11vw,168px);line-height:.88;letter-spacing:-.045em;font-weight:700;font-variation-settings:"wdth" 80}
+.showcase-top.big .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.rb-line + .meta3{margin-top:clamp(28px,3.4vw,44px)}

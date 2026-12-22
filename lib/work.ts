@@ -368,16 +368,16 @@ const extra: WorkProject[] = [
   },
   {
     slug: "dil-se-rave",
-    name: "DSR / Dil Se Rave",
-    description: "Six concept films and twelve silent backdrop loops.",
+    name: "Dil Se Rave",
+    description: "A desi rave community from San Francisco: stage loops, six concept films and twelve backdrop studies.",
     brief: "Explore a visual language for performance backdrops, then tell the set's songs as stories.",
     contribution:
       "Six concept films: each song as a duo story, locked to the beat, with 26 jellyfish and letter loops cut in on bar lines. Before them, five recovered directions and seven layered adaptations, presented as twelve silent loop studies.",
-    status: "Concept films and motion studies",
+    status: "Stage loops, concept films and motion studies",
     disciplines: ["Motion", "Concepts"],
     media: newMedia("dil-se-rave"),
-    note: "Concept films shown silent, because the soundtracks are the duo's edits of commercial songs. Venue deployment remains unverified.",
-    modifiedAt: "2026-10-22",
+    note: "Loop cuts come from the anniversary show files and play with the duo's own edits. The concept films play silent.",
+    modifiedAt: "2026-12-23",
   },
   {
     slug: "mch-art",

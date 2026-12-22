@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...[
       { route: "/lab/skills", date: "2026-09-15" },
       { route: "/studio-notes-september-2026", date: "2026-09-15" },
-      { route: "/studio-notes/opc-issue-02-build", date: "2026-11-30" },
+      { route: "/studio-notes/opc-issue-02-build", date: "2026-12-23" },
       { route: "/50-shades-of-meow", date: "2026-10-19" },
       { route: "/tales-of-meow", date: "2026-10-19" },
       { route: "/tech-misc-larp", date: "2026-09-12" },
@@ -35,7 +35,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       { route: "/privacy", date: "2026-07-28" },
       { route: "/merak3i-sauce", date: "2026-11-30" },
       { route: "/work/hegde-bros", date: "2026-10-07" },
-      { route: "/work/lychy-jelly", date: "2026-11-12" },
+      { route: "/work/lychy-jelly", date: "2026-12-23" },
+      { route: "/work/filmy-af", date: "2026-12-23" },
       { route: "/work/sirens", date: "2026-12-15" },
       { route: "/work/blum", date: "2026-12-15" },
     ].map((p) => ({ url: siteConfig.url + p.route, lastModified: p.date })),

@@ -14,6 +14,9 @@ Canonical: ${siteConfig.url}/
 - [Lab](${siteConfig.url}/lab): tools, motion studies and original art
 - [Sirens Lounge & Bar](${siteConfig.url}/work/sirens): San Diego bar brand, pin-up crew characters, website (sirensloungenbar.com) and opening-week launch
 - [BLUM rebrand](${siteConfig.url}/work/blum): Tender Moments Hebbal renamed BLUM International Preschool & Montessori; Hoovi mascot, print, walls, website (blum-edu.com)
+- [Filmy AF](${siteConfig.url}/work/filmy-af): stage visuals for a monthly Bollywood party in the San Francisco Bay Area (instagram.com/filmy__af); ten screen loops, logo treatments, posters
+- [Lychy Jelly](${siteConfig.url}/work/lychy-jelly): San Francisco desi EDM duo of Rushil and Diksha; VJ loops, mascots, concept films, one identity across Lychy Jelly, Filmy AF and Dil Se Rave
+- [Dil Se Rave](${siteConfig.url}/work/dil-se-rave): desi rave community started by Lychy Jelly in November 2025; its story and stage visuals
 - [Patherle build](${siteConfig.url}/work/patherle): selected interfaces, beta status
 - [1ClickWebsite India build](${siteConfig.url}/work/1clickwebsite-india): alpha workflow exploration
 - [meow.wild build](${siteConfig.url}/work/meow-wild): interactive cat scroll story
