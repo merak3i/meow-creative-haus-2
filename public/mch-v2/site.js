@@ -275,11 +275,13 @@ if(loops.length&&!reduce&&'IntersectionObserver' in window){
 /* photo dumps: swipe, drag, arrow keys and a frame counter */
 $$('.dump').forEach(d=>{const tr=d.querySelector('.dump-track'),sl=[...d.querySelectorAll('.dump-slide')];if(!tr||!sl.length)return;
   const cnt=d.querySelector('.dump-count b'),cap=d.querySelector('.dump-cap'),[pv,nx]=d.querySelectorAll('.dump-btn');
-  let cur=0;const pad=n=>String(n+1).padStart(2,'0');
+  let cur=0,hold=false;const pad=n=>String(n+1).padStart(2,'0');
   const nearest=()=>{const mx=tr.scrollWidth-tr.clientWidth;if(mx>4&&tr.scrollLeft<=2)return 0;if(mx>4&&tr.scrollLeft>=mx-2)return sl.length-1;const c=tr.scrollLeft+tr.clientWidth/2;let b=0,bd=1e9;sl.forEach((s,i)=>{const dd=Math.abs(s.offsetLeft+s.offsetWidth/2-c);if(dd<bd){bd=dd;b=i;}});return b;};
   const show=i=>{cur=i;if(cnt)cnt.textContent=pad(i);if(cap)cap.textContent=sl[i].dataset.cap||'';if(pv)pv.disabled=i===0;if(nx)nx.disabled=i===sl.length-1;};
-  const go=i=>{i=clamp(i,0,sl.length-1);const s=sl[i];tr.scrollTo({left:s.offsetLeft-(tr.clientWidth-s.offsetWidth)/2,behavior:reduce?'auto':'smooth'});show(i);};
-  let tk=false;tr.addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{tk=false;show(nearest());});},{passive:true});
+  const go=i=>{i=clamp(i,0,sl.length-1);hold=true;const s=sl[i];tr.scrollTo({left:s.offsetLeft-(tr.clientWidth-s.offsetWidth)/2,behavior:reduce?'auto':'smooth'});show(i);};
+  let tk=false;tr.addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{tk=false;if(!hold)show(nearest());});},{passive:true});
+  /* buttons and arrow keys own the counter until the reader scrolls by hand */
+  ['wheel','touchstart','pointerdown'].forEach(t=>tr.addEventListener(t,()=>{hold=false;},{passive:true}));
   if(pv)pv.addEventListener('click',()=>go(cur-1));if(nx)nx.addEventListener('click',()=>go(cur+1));
   tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1);}else if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1);}});
   let dx=null,sx=0;
